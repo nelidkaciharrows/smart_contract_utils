@@ -4,3 +4,5 @@ print("Initial script")
 counter = 0  # Initialize transaction counter
 
 def calculate_hash(data): return hash(data)  # Placeholder for hash function
+
+# Simulate transaction validation
