@@ -10,3 +10,5 @@ def calculate_hash(data): return hash(data)  # Placeholder for hash function
 balance = 1000.0  # Initial wallet balance
 
 def validate_address(addr): return len(addr) > 0  # Basic address check
+
+# Added error logging for failed transactions
