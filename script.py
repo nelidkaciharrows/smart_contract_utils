@@ -12,3 +12,5 @@ balance = 1000.0  # Initial wallet balance
 def validate_address(addr): return len(addr) > 0  # Basic address check
 
 # Added error logging for failed transactions
+
+transactions = []  # Store transaction history
