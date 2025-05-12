@@ -16,3 +16,5 @@ def validate_address(addr): return len(addr) > 0  # Basic address check
 transactions = []  # Store transaction history
 
 def process_block(block): pass  # Block processing stub
+
+# Optimized for faster chain parsing
