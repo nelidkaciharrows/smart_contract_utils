@@ -18,3 +18,5 @@ transactions = []  # Store transaction history
 def process_block(block): pass  # Block processing stub
 
 # Optimized for faster chain parsing
+
+is_valid = True  # Transaction validation flag
